@@ -68,12 +68,35 @@
     @media (max-width: 600px) {
       .wrapper { width: 100vw; }
     }
-  </style>
+  
+.countdown{position:absolute;top:8.5%;left:0;width:100%;text-align:center;color:#172036;pointer-events:none;font-family:Georgia,"Times New Roman",serif}
+.countdown-label{font-size:clamp(11px,2.1vw,18px);letter-spacing:.22em;text-transform:uppercase}
+.countdown-number{font-size:clamp(38px,9vw,78px);line-height:1;margin:.08em 0}
+.countdown-unit{font-size:clamp(12px,2.5vw,20px);letter-spacing:.14em;text-transform:uppercase}
+</style>
 </head>
 <body>
   <main class="wrapper">
     <img class="cover" src="entrada.png" alt="Invitación de Nayeli y Paul" />
-    <a class="envelope-link" href="invitacion.pdf" aria-label="Abrir invitación completa"></a>
+    <div class="countdown">
+<div class="countdown-label">Faltan</div>
+<div class="countdown-number" id="days">—</div>
+<div class="countdown-unit" id="unit">días</div>
+</div>
+<a class="envelope-link" href="invitacion.pdf" aria-label="Abrir invitación completa"></a>
   </main>
+<script>
+function updateCountdown(){
+ const wedding=new Date("2026-10-10T00:00:00-07:00");
+ const diff=wedding-new Date();
+ const n=document.getElementById("days"),u=document.getElementById("unit");
+ if(diff<=0){n.textContent="HOY";u.textContent="¡es el gran día!";return;}
+ const days=Math.ceil(diff/86400000);
+ n.textContent=days;
+ u.textContent=days===1?"día":"días";
+}
+updateCountdown();
+setInterval(updateCountdown,60000);
+</script>
 </body>
 </html>
