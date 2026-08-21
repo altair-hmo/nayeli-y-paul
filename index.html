@@ -1,102 +1,170 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Nayeli & Paul</title>
+<meta name="description" content="¡Nos casamos! Te invitamos a celebrar con nosotros.">
 
-  <title>Nayeli & Paul</title>
-  <meta name="description" content="¡Nos casamos! Te invitamos a celebrar con nosotros." />
+<meta property="og:title" content="Nayeli & Paul">
+<meta property="og:description" content="¡Nos casamos! Te invitamos a celebrar con nosotros.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://altair-hmo.github.io/nayeli-y-paul/">
+<meta property="og:image" content="https://altair-hmo.github.io/nayeli-y-paul/preview.jpg">
+<meta property="og:image:secure_url" content="https://altair-hmo.github.io/nayeli-y-paul/preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1201">
+<meta property="og:image:height" content="621">
 
-  <meta property="og:title" content="Nayeli & Paul" />
-  <meta property="og:description" content="¡Nos casamos! Te invitamos a celebrar con nosotros." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://altair-hmo.github.io/nayeli-y-paul/" />
-  <meta property="og:site_name" content="Nayeli & Paul" />
+<style>
+html,body{
+  margin:0;padding:0;width:100%;min-height:100%;background:#f4efe8;
+}
+body{
+  display:flex;justify-content:center;align-items:flex-start;
+}
+.wrapper{
+  position:relative;width:min(100vw,960px);
+}
+.cover{
+  display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none;
+}
+.envelope-link{
+  position:absolute;left:18.6%;top:38.2%;width:62.8%;height:24.4%;
+  display:block;cursor:pointer;-webkit-tap-highlight-color:transparent;
+}
 
-  <meta property="og:image" content="https://altair-hmo.github.io/nayeli-y-paul/preview.jpg" />
-  <meta property="og:image:secure_url" content="https://altair-hmo.github.io/nayeli-y-paul/preview.jpg" />
-  <meta property="og:image:type" content="image/jpeg" />
-  <meta property="og:image:width" content="1201" />
-  <meta property="og:image:height" content="621" />
-  <meta property="og:image:alt" content="Invitación de boda de Nayeli y Paul" />
+/* Mismo tratamiento tipográfico del contador simple anterior */
+.countdown{
+  position:absolute;
+  top:7.8%;
+  left:0;
+  width:100%;
+  text-align:center;
+  color:#172036;
+  pointer-events:none;
+  font-family:Georgia,"Times New Roman",serif;
+}
+.countdown-title{
+  font-size:clamp(11px,2.1vw,18px);
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  margin-bottom:1.15em;
+}
+.countdown-grid{
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  gap:clamp(7px,1.7vw,18px);
+}
+.countdown-item{
+  width:clamp(50px,11vw,95px);
+}
+.countdown-number{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(31px,7vw,62px);
+  line-height:.95;
+  font-weight:400;
+}
+.countdown-label{
+  margin-top:.42em;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(8px,1.45vw,13px);
+  letter-spacing:.12em;
+  text-transform:uppercase;
+}
+.countdown-separator{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(28px,6vw,54px);
+  line-height:.82;
+  font-weight:400;
+  opacity:.48;
+}
 
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Nayeli & Paul" />
-  <meta name="twitter:description" content="¡Nos casamos! Te invitamos a celebrar con nosotros." />
-  <meta name="twitter:image" content="https://altair-hmo.github.io/nayeli-y-paul/preview.jpg" />
-
-  <style>
-    html, body {
-      margin: 0;
-      padding: 0;
-      width: 100%;
-      min-height: 100%;
-      background: #f4efe8;
-    }
-
-    body {
-      display: flex;
-      justify-content: center;
-      align-items: flex-start;
-      font-family: Arial, sans-serif;
-    }
-
-    .wrapper {
-      position: relative;
-      width: min(100vw, 960px);
-    }
-
-    .cover {
-      display: block;
-      width: 100%;
-      height: auto;
-      user-select: none;
-      -webkit-user-drag: none;
-    }
-
-    .envelope-link {
-      position: absolute;
-      left: 18.6%;
-      top: 38.2%;
-      width: 62.8%;
-      height: 24.4%;
-      display: block;
-      cursor: pointer;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    @media (max-width: 600px) {
-      .wrapper { width: 100vw; }
-    }
-  
-.countdown{position:absolute;top:8.5%;left:0;width:100%;text-align:center;color:#172036;pointer-events:none;font-family:Georgia,"Times New Roman",serif}
-.countdown-label{font-size:clamp(11px,2.1vw,18px);letter-spacing:.22em;text-transform:uppercase}
-.countdown-number{font-size:clamp(38px,9vw,78px);line-height:1;margin:.08em 0}
-.countdown-unit{font-size:clamp(12px,2.5vw,20px);letter-spacing:.14em;text-transform:uppercase}
+@media(max-width:600px){
+  .wrapper{width:100vw}
+}
 </style>
 </head>
+
 <body>
-  <main class="wrapper">
-    <img class="cover" src="entrada.png" alt="Invitación de Nayeli y Paul" />
-    <div class="countdown">
-<div class="countdown-label">Faltan</div>
-<div class="countdown-number" id="days">—</div>
-<div class="countdown-unit" id="unit">días</div>
-</div>
-<a class="envelope-link" href="invitacion.pdf" aria-label="Abrir invitación completa"></a>
-  </main>
+<main class="wrapper">
+  <img class="cover" src="entrada.png" alt="Invitación de Nayeli y Paul">
+
+  <div class="countdown" aria-label="Cuenta regresiva para la boda">
+    <div class="countdown-title">Faltan</div>
+
+    <div class="countdown-grid">
+      <div class="countdown-item">
+        <div class="countdown-number" id="days">00</div>
+        <div class="countdown-label">Días</div>
+      </div>
+
+      <div class="countdown-separator">:</div>
+
+      <div class="countdown-item">
+        <div class="countdown-number" id="hours">00</div>
+        <div class="countdown-label">Horas</div>
+      </div>
+
+      <div class="countdown-separator">:</div>
+
+      <div class="countdown-item">
+        <div class="countdown-number" id="minutes">00</div>
+        <div class="countdown-label">Min</div>
+      </div>
+
+      <div class="countdown-separator">:</div>
+
+      <div class="countdown-item">
+        <div class="countdown-number" id="seconds">00</div>
+        <div class="countdown-label">Seg</div>
+      </div>
+    </div>
+  </div>
+
+  <a class="envelope-link" href="invitacion.pdf" aria-label="Abrir invitación completa"></a>
+</main>
+
 <script>
-function updateCountdown(){
- const wedding=new Date("2026-10-10T00:00:00-07:00");
- const diff=wedding-new Date();
- const n=document.getElementById("days"),u=document.getElementById("unit");
- if(diff<=0){n.textContent="HOY";u.textContent="¡es el gran día!";return;}
- const days=Math.ceil(diff/86400000);
- n.textContent=days;
- u.textContent=days===1?"día":"días";
+function pad(n){
+  return String(n).padStart(2,"0");
 }
+
+function updateCountdown(){
+  const wedding = new Date("2026-10-10T18:00:00-07:00");
+  let diff = wedding - new Date();
+
+  const d=document.getElementById("days");
+  const h=document.getElementById("hours");
+  const m=document.getElementById("minutes");
+  const s=document.getElementById("seconds");
+
+  if(diff<=0){
+    d.textContent="00";
+    h.textContent="00";
+    m.textContent="00";
+    s.textContent="00";
+    document.querySelector(".countdown-title").textContent="¡Hoy es el gran día!";
+    return;
+  }
+
+  const days=Math.floor(diff/86400000);
+  diff%=86400000;
+  const hours=Math.floor(diff/3600000);
+  diff%=3600000;
+  const minutes=Math.floor(diff/60000);
+  diff%=60000;
+  const seconds=Math.floor(diff/1000);
+
+  d.textContent=pad(days);
+  h.textContent=pad(hours);
+  m.textContent=pad(minutes);
+  s.textContent=pad(seconds);
+}
+
 updateCountdown();
-setInterval(updateCountdown,60000);
+setInterval(updateCountdown,1000);
 </script>
 </body>
 </html>
